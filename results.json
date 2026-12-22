@@ -1,0 +1,222 @@
+{
+ "memory": {
+  "single": {
+   "8": {
+    "sweeps": 3.4,
+    "error": 0.1,
+    "ns for each place": 70.0
+   },
+   "16": {
+    "sweeps": 10.3,
+    "error": 0.1,
+    "ns for each place": 26.8
+   },
+   "32": {
+    "sweeps": 47.9,
+    "error": 2.2,
+    "ns for each place": 15.6
+   },
+   "64": {
+    "sweeps": 180.9,
+    "error": 15.7,
+    "ns for each place": 13.2
+   }
+  },
+  "cluster": {
+   "8": {
+    "sweeps": 2.4,
+    "error": 0.1,
+    "ns for each place": 66.9
+   },
+   "16": {
+    "sweeps": 3.0,
+    "error": 0.1,
+    "ns for each place": 57.9
+   },
+   "32": {
+    "sweeps": 3.5,
+    "error": 0.0,
+    "ns for each place": 52.2
+   },
+   "64": {
+    "sweeps": 4.4,
+    "error": 0.0,
+    "ns for each place": 62.6
+   },
+   "128": {
+    "sweeps": 4.8,
+    "error": 1.0,
+    "ns for each place": 63.9
+   },
+   "256": {
+    "sweeps": 3.3,
+    "error": 0.3,
+    "ns for each place": 76.7
+   }
+  },
+  "single grows with the power": 2.13,
+  "cluster grows with the power": 0.17
+ },
+ "away": {
+  "1.8": {
+   "single": {
+    "sweeps": 1.5,
+    "error": 0.0,
+    "ns for each place": 12.2
+   },
+   "cluster": {
+    "sweeps": 1.8,
+    "error": 0.1,
+    "ns for each place": 64.5
+   }
+  },
+  "3.5": {
+   "single": {
+    "sweeps": 1.2,
+    "error": 0.0,
+    "ns for each place": 12.7
+   },
+   "cluster": {
+    "sweeps": 0.5,
+    "error": 0.0,
+    "ns for each place": 42.4
+   }
+  }
+ },
+ "energy": [
+  {
+   "size": 16,
+   "temperature": 2.0,
+   "simulated": -1.74458,
+   "error": 0.00127,
+   "exact": -1.74553,
+   "errors off": 0.7
+  },
+  {
+   "size": 16,
+   "temperature": 2.2692,
+   "simulated": -1.45475,
+   "error": 0.00242,
+   "exact": -1.45306,
+   "errors off": -0.7
+  },
+  {
+   "size": 16,
+   "temperature": 2.5,
+   "simulated": -1.13016,
+   "error": 0.002,
+   "exact": -1.13132,
+   "errors off": 0.6
+  },
+  {
+   "size": 32,
+   "temperature": 2.0,
+   "simulated": -1.74577,
+   "error": 0.00062,
+   "exact": -1.74556,
+   "errors off": -0.3
+  },
+  {
+   "size": 32,
+   "temperature": 2.2692,
+   "simulated": -1.43119,
+   "error": 0.00155,
+   "exact": -1.43366,
+   "errors off": 1.6
+  },
+  {
+   "size": 32,
+   "temperature": 2.5,
+   "simulated": -1.10754,
+   "error": 0.00086,
+   "exact": -1.10729,
+   "errors off": -0.3
+  },
+  {
+   "size": 64,
+   "temperature": 2.0,
+   "simulated": -1.74562,
+   "error": 0.00031,
+   "exact": -1.74556,
+   "errors off": -0.2
+  },
+  {
+   "size": 64,
+   "temperature": 2.2692,
+   "simulated": -1.42398,
+   "error": 0.00089,
+   "exact": -1.42394,
+   "errors off": -0.0
+  },
+  {
+   "size": 64,
+   "temperature": 2.5,
+   "simulated": -1.10642,
+   "error": 0.00039,
+   "exact": -1.10608,
+   "errors off": -0.9
+  },
+  {
+   "size": 128,
+   "temperature": 2.0,
+   "simulated": -1.74602,
+   "error": 0.0003,
+   "exact": -1.74556,
+   "errors off": -1.5
+  },
+  {
+   "size": 128,
+   "temperature": 2.2692,
+   "simulated": -1.4199,
+   "error": 0.00099,
+   "exact": -1.41908,
+   "errors off": -0.8
+  },
+  {
+   "size": 128,
+   "temperature": 2.5,
+   "simulated": -1.10668,
+   "error": 0.00039,
+   "exact": -1.10608,
+   "errors off": -1.5
+  }
+ ],
+ "powers": {
+  "order": [
+   -0.1215,
+   0.0039
+  ],
+  "squared order": [
+   -0.2453,
+   0.0062
+  ]
+ },
+ "critical temperature": {
+  "exact in 2D": 2.26919,
+  "best known in 3D": 4.51152,
+  "2D": {
+   "16 and 32": [
+    2.269,
+    0.0031
+   ],
+   "32 and 64": [
+    2.2724,
+    0.0033
+   ],
+   "64 and 128": [
+    2.2718,
+    0.0031
+   ]
+  },
+  "3D": {
+   "8 and 16": [
+    4.5079,
+    0.0036
+   ],
+   "12 and 24": [
+    4.5145,
+    0.0015
+   ]
+  }
+ }
+}
